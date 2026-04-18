@@ -1,0 +1,9 @@
+[project]
+name = "qiangpiao"
+version = "0.1.0"
+description = "京东抢购脚本 - 支持安卓 Termux 运行"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests >= 2.25.0",
+]
